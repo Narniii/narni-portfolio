@@ -18,7 +18,7 @@ export default function About() {
           }}
           transition={{ duration: 0.7 }}
         >
-          <p className="mb-4 text-sm uppercase tracking-[0.3em] text-zinc-500">
+          <p className="mb-4 text-sm uppercase tracking-[0.3em] text-lime-400">
             About me
           </p>
 

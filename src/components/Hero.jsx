@@ -58,7 +58,18 @@ export default function Hero() {
           <motion.span
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
+            transition={{
+              opacity: { duration: 0.6, delay: 0.2, ease: "easeOut" },
+              y: { duration: 0.6, delay: 0.2, ease: "easeOut" },
+            }}
+            whileHover={{
+              scale: 1.1,
+              transition: {
+                duration: 0.2,
+                delay: 0.2,
+                ease: "easeOut",
+              },
+            }}
             className="bg-gradient-to-r from-white via-zinc-200 to-zinc-500 bg-clip-text text-transparent"
           >
             code
@@ -68,7 +79,18 @@ export default function Hero() {
           <motion.span
             initial={{ opacity: 0, x: -10 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.4, delay: 0.4, ease: "easeOut" }}
+            transition={{
+              opacity: { duration: 0.4, delay: 0.4, ease: "easeOut" },
+              y: { duration: 0.4, delay: 0.4, ease: "easeOut" },
+            }}
+            whileHover={{
+              scale: 1.1,
+              transition: {
+                duration: 0.2,
+                delay: 0.2,
+                ease: "easeOut",
+              },
+            }}
             className="text-4xl font-normal text-lime-400 sm:text-5xl md:text-6xl"
           >
             →
@@ -78,7 +100,18 @@ export default function Hero() {
           <motion.span
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.5, ease: "easeOut" }}
+            transition={{
+              opacity: { duration: 0.6, delay: 0.5, ease: "easeOut" },
+              y: { duration: 0.6, delay: 0.5, ease: "easeOut" },
+            }}
+            whileHover={{
+              scale: 1.1,
+              transition: {
+                duration: 0.2,
+                delay: 0.2,
+                ease: "easeOut",
+              },
+            }}
             className="bg-gradient-to-r from-white via-zinc-200 to-zinc-500 bg-clip-text text-transparent"
           >
             teach
@@ -88,7 +121,18 @@ export default function Hero() {
           <motion.span
             initial={{ opacity: 0, x: -10 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.4, delay: 0.7, ease: "easeOut" }}
+            transition={{
+              opacity: { duration: 0.4, delay: 0.7, ease: "easeOut" },
+              y: { duration: 0.4, delay: 0.7, ease: "easeOut" },
+            }}
+            whileHover={{
+              scale: 1.1,
+              transition: {
+                duration: 0.2,
+                delay: 0.2,
+                ease: "easeOut",
+              },
+            }}
             className="text-4xl font-normal text-lime-400 sm:text-5xl md:text-6xl"
           >
             →
@@ -98,7 +142,18 @@ export default function Hero() {
           <motion.span
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.8, ease: "easeOut" }}
+            transition={{
+              opacity: { duration: 0.6, delay: 0.8, ease: "easeOut" },
+              y: { duration: 0.6, delay: 0.8, ease: "easeOut" },
+            }}
+            whileHover={{
+              scale: 1.1,
+              transition: {
+                duration: 0.2,
+                delay: 0.2,
+                ease: "easeOut",
+              },
+            }}
             className="bg-gradient-to-r from-white via-zinc-200 to-zinc-500 bg-clip-text text-transparent"
           >
             learn
@@ -108,7 +163,19 @@ export default function Hero() {
           <motion.span
             initial={{ opacity: 0, x: -10 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.4, delay: 1, ease: "easeOut" }}
+            // transition={{ duration: 0.4, delay: 1, ease: "easeOut" }}
+            transition={{
+              opacity: { duration: 0.4, delay: 1, ease: "easeOut" },
+              y: { duration: 0.4, delay: 1, ease: "easeOut" },
+            }}
+            whileHover={{
+              scale: 1.1,
+              transition: {
+                duration: 0.2,
+                delay: 0.2,
+                ease: "easeOut",
+              },
+            }}
             className="text-4xl font-normal text-lime-400 sm:text-5xl md:text-6xl"
           >
             →
@@ -118,7 +185,19 @@ export default function Hero() {
           <motion.span
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 1.1, ease: "easeOut" }}
+            // transition={{ duration: 0.6, delay: 1.1, ease: "easeOut" }}
+            transition={{
+              opacity: { duration: 0.6, delay: 1.1, ease: "easeOut" },
+              y: { duration: 0.6, delay: 1.1, ease: "easeOut" },
+            }}
+            whileHover={{
+              scale: 1.1,
+              transition: {
+                duration: 0.2,
+                delay: 0.2,
+                ease: "easeOut",
+              },
+            }}
             className="bg-gradient-to-r from-white via-zinc-200 to-zinc-500 bg-clip-text text-transparent"
           >
             repeat

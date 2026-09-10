@@ -23,7 +23,7 @@ export default function Contact() {
         }}
         className="mx-auto max-w-3xl text-center"
       >
-        <p className="text-sm uppercase tracking-[0.3em] text-zinc-500">
+        <p className="text-sm uppercase tracking-[0.3em] text-lime-400">
           Contact
         </p>
         <h2 className="mt-5 text-4xl font-bold sm:text-6xl">

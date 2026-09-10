@@ -37,7 +37,7 @@ export default function Skills() {
             ease: "easeOut",
           }}
         >
-          <p className="text-sm uppercase tracking-[0.3em] text-zinc-500">
+          <p className="text-sm uppercase tracking-[0.3em] text-lime-400">
             Skills
           </p>
 

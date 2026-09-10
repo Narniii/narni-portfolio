@@ -39,13 +39,16 @@ export default function Navbar() {
           ))}
         </div>
         {/* CV */}
-        <a
+        <motion.a
           href="/cv.pdf"
           download
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.97 }}
           className="hidden rounded-full border border-zinc-700 px-4 py-2 text-sm transition-all hover:border-lime-400 hover:bg-lime-400 hover:text-black md:block"
         >
           Download CV
-        </a>
+        </motion.a>
+
         {/* Mobile Menu Button */}
         <button
           onClick={() => setIsOpen(!isOpen)}
